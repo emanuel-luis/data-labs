@@ -16,7 +16,7 @@
     "write_b_s": 275.7,
     "write_b_ms_per_commit": 275.7,
     "checkpoint_s": 2.78,
-    "compact_vacuum_s": 1.0,
+    "compact_vacuum_s": 1,
     "answers_agree": 1,
     "files_a": 1,
     "log_entries_a": 1,
@@ -149,7 +149,7 @@
     "spark_compact_speedup_cold_x": 2.49,
     "spark_compact_speedup_warm_x": 2.22,
     "spark_compacted_vs_a_cold_x": 0.74,
-    "spark_gap_closed_by_checkpoint_pct": 115.0,
+    "spark_gap_closed_by_checkpoint_pct": 115,
     "polars_vs_duckdb_a_cold_x": 1.02,
     "polars_vs_duckdb_b_cold_x": 0.81,
     "polars_vs_duckdb_b_ckpt_cold_x": 1.28,
@@ -225,7 +225,8 @@
           "value": 6.399,
           "series": "Spark"
         }
-      ]
+      ],
+      "subtitle": "seconds, sum of the 3 query medians, lower is better"
     },
     {
       "title": "Warm read time, sum of 3 query medians",
@@ -291,7 +292,8 @@
           "value": 1.257,
           "series": "Spark"
         }
-      ]
+      ],
+      "subtitle": "seconds, sum of the 3 query medians, lower is better"
     },
     {
       "title": "Cold read slowdown vs the one-commit table A",
@@ -342,7 +344,8 @@
           "value": 0.74,
           "series": "Spark"
         }
-      ]
+      ],
+      "subtitle": "times slower than table A, lower is better"
     }
   ],
   "table": {
