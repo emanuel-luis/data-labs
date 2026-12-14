@@ -1,0 +1,486 @@
+{
+  "versions": {
+    "duckdb": "2.0.1",
+    "polars": "2.2.0",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5",
+    "deltalake": "1.7.0",
+    "pyspark": "4.3.0",
+    "delta-spark": "4.5.0"
+  },
+  "metrics": {
+    "rows": 1000000,
+    "commits_b": 1000,
+    "spark_startup_s": 24.94,
+    "write_a_s": 0.81,
+    "write_b_s": 275.7,
+    "write_b_ms_per_commit": 275.7,
+    "checkpoint_s": 2.78,
+    "compact_vacuum_s": 1.0,
+    "answers_agree": 1,
+    "files_a": 1,
+    "log_entries_a": 1,
+    "replay_a": 1,
+    "duckdb_a_count_cold_s": 0.01,
+    "duckdb_a_count_warm_s": 0.009,
+    "duckdb_a_day_sum_cold_s": 0.041,
+    "duckdb_a_day_sum_warm_s": 0.017,
+    "duckdb_a_group_by_cold_s": 0.024,
+    "duckdb_a_group_by_warm_s": 0.025,
+    "duckdb_a_total_cold_s": 0.076,
+    "duckdb_a_total_warm_s": 0.051,
+    "polars_a_count_cold_s": 0.011,
+    "polars_a_count_warm_s": 0.002,
+    "polars_a_day_sum_cold_s": 0.034,
+    "polars_a_day_sum_warm_s": 0.018,
+    "polars_a_group_by_cold_s": 0.032,
+    "polars_a_group_by_warm_s": 0.014,
+    "polars_a_total_cold_s": 0.077,
+    "polars_a_total_warm_s": 0.034,
+    "spark_a_count_cold_s": 3.991,
+    "spark_a_count_warm_s": 0.416,
+    "spark_a_day_sum_cold_s": 2.439,
+    "spark_a_day_sum_warm_s": 0.421,
+    "spark_a_group_by_cold_s": 2.214,
+    "spark_a_group_by_warm_s": 0.845,
+    "spark_a_total_cold_s": 8.645,
+    "spark_a_total_warm_s": 1.682,
+    "files_b": 1000,
+    "log_entries_b": 1000,
+    "replay_b": 1000,
+    "duckdb_b_count_cold_s": 1.342,
+    "duckdb_b_count_warm_s": 1.185,
+    "duckdb_b_day_sum_cold_s": 1.048,
+    "duckdb_b_day_sum_warm_s": 1.123,
+    "duckdb_b_group_by_cold_s": 1.181,
+    "duckdb_b_group_by_warm_s": 1.322,
+    "duckdb_b_total_cold_s": 3.571,
+    "duckdb_b_total_warm_s": 3.631,
+    "polars_b_count_cold_s": 0.975,
+    "polars_b_count_warm_s": 0.094,
+    "polars_b_day_sum_cold_s": 0.949,
+    "polars_b_day_sum_warm_s": 0.012,
+    "polars_b_group_by_cold_s": 0.974,
+    "polars_b_group_by_warm_s": 0.142,
+    "polars_b_total_cold_s": 2.898,
+    "polars_b_total_warm_s": 0.249,
+    "spark_b_count_cold_s": 4.153,
+    "spark_b_count_warm_s": 0.368,
+    "spark_b_day_sum_cold_s": 7.869,
+    "spark_b_day_sum_warm_s": 0.889,
+    "spark_b_group_by_cold_s": 3.903,
+    "spark_b_group_by_warm_s": 1.53,
+    "spark_b_total_cold_s": 15.925,
+    "spark_b_total_warm_s": 2.787,
+    "files_b_ckpt": 1000,
+    "log_entries_b_ckpt": 1000,
+    "replay_b_ckpt": 0,
+    "duckdb_b_ckpt_count_cold_s": 0.116,
+    "duckdb_b_ckpt_count_warm_s": 0.105,
+    "duckdb_b_ckpt_day_sum_cold_s": 0.03,
+    "duckdb_b_ckpt_day_sum_warm_s": 0.028,
+    "duckdb_b_ckpt_group_by_cold_s": 0.121,
+    "duckdb_b_ckpt_group_by_warm_s": 0.121,
+    "duckdb_b_ckpt_total_cold_s": 0.267,
+    "duckdb_b_ckpt_total_warm_s": 0.254,
+    "polars_b_ckpt_count_cold_s": 0.125,
+    "polars_b_ckpt_count_warm_s": 0.112,
+    "polars_b_ckpt_day_sum_cold_s": 0.049,
+    "polars_b_ckpt_day_sum_warm_s": 0.016,
+    "polars_b_ckpt_group_by_cold_s": 0.168,
+    "polars_b_ckpt_group_by_warm_s": 0.126,
+    "polars_b_ckpt_total_cold_s": 0.342,
+    "polars_b_ckpt_total_warm_s": 0.254,
+    "spark_b_ckpt_count_cold_s": 2.165,
+    "spark_b_ckpt_count_warm_s": 0.318,
+    "spark_b_ckpt_day_sum_cold_s": 2.347,
+    "spark_b_ckpt_day_sum_warm_s": 0.532,
+    "spark_b_ckpt_group_by_cold_s": 3.039,
+    "spark_b_ckpt_group_by_warm_s": 1.825,
+    "spark_b_ckpt_total_cold_s": 7.552,
+    "spark_b_ckpt_total_warm_s": 2.675,
+    "files_b_compact": 1,
+    "log_entries_b_compact": 1003,
+    "replay_b_compact": 3,
+    "duckdb_b_compact_count_cold_s": 0.042,
+    "duckdb_b_compact_count_warm_s": 0.035,
+    "duckdb_b_compact_day_sum_cold_s": 0.047,
+    "duckdb_b_compact_day_sum_warm_s": 0.041,
+    "duckdb_b_compact_group_by_cold_s": 0.041,
+    "duckdb_b_compact_group_by_warm_s": 0.042,
+    "duckdb_b_compact_total_cold_s": 0.13,
+    "duckdb_b_compact_total_warm_s": 0.118,
+    "polars_b_compact_count_cold_s": 0.028,
+    "polars_b_compact_count_warm_s": 0.002,
+    "polars_b_compact_day_sum_cold_s": 0.048,
+    "polars_b_compact_day_sum_warm_s": 0.02,
+    "polars_b_compact_group_by_cold_s": 0.039,
+    "polars_b_compact_group_by_warm_s": 0.019,
+    "polars_b_compact_total_cold_s": 0.115,
+    "polars_b_compact_total_warm_s": 0.041,
+    "spark_b_compact_count_cold_s": 2.252,
+    "spark_b_compact_count_warm_s": 0.259,
+    "spark_b_compact_day_sum_cold_s": 2.118,
+    "spark_b_compact_day_sum_warm_s": 0.406,
+    "spark_b_compact_group_by_cold_s": 2.029,
+    "spark_b_compact_group_by_warm_s": 0.592,
+    "spark_b_compact_total_cold_s": 6.399,
+    "spark_b_compact_total_warm_s": 1.257,
+    "duckdb_b_vs_a_cold_x": 47.29,
+    "duckdb_b_vs_a_warm_x": 70.57,
+    "duckdb_checkpoint_speedup_cold_x": 13.39,
+    "duckdb_checkpoint_speedup_warm_x": 14.28,
+    "duckdb_compact_speedup_cold_x": 27.37,
+    "duckdb_compact_speedup_warm_x": 30.68,
+    "duckdb_compacted_vs_a_cold_x": 1.73,
+    "duckdb_gap_closed_by_checkpoint_pct": 94.5,
+    "polars_b_vs_a_cold_x": 37.71,
+    "polars_b_vs_a_warm_x": 7.22,
+    "polars_checkpoint_speedup_cold_x": 8.49,
+    "polars_checkpoint_speedup_warm_x": 0.98,
+    "polars_compact_speedup_cold_x": 25.25,
+    "polars_compact_speedup_warm_x": 6.1,
+    "polars_compacted_vs_a_cold_x": 1.49,
+    "polars_gap_closed_by_checkpoint_pct": 90.6,
+    "spark_b_vs_a_cold_x": 1.84,
+    "spark_b_vs_a_warm_x": 1.66,
+    "spark_checkpoint_speedup_cold_x": 2.11,
+    "spark_checkpoint_speedup_warm_x": 1.04,
+    "spark_compact_speedup_cold_x": 2.49,
+    "spark_compact_speedup_warm_x": 2.22,
+    "spark_compacted_vs_a_cold_x": 0.74,
+    "spark_gap_closed_by_checkpoint_pct": 115.0,
+    "polars_vs_duckdb_a_cold_x": 1.02,
+    "polars_vs_duckdb_b_cold_x": 0.81,
+    "polars_vs_duckdb_b_ckpt_cold_x": 1.28,
+    "polars_vs_duckdb_b_compact_cold_x": 0.88,
+    "spark_vs_duckdb_a_cold_x": 114.48,
+    "spark_vs_duckdb_b_cold_x": 4.46,
+    "spark_vs_duckdb_b_ckpt_cold_x": 28.31,
+    "spark_vs_duckdb_b_compact_cold_x": 49.05,
+    "total_runtime_s": 542.8
+  },
+  "charts": [
+    {
+      "title": "Cold read time, sum of 3 query medians",
+      "unit": "s",
+      "bars": [
+        {
+          "label": "A 1 commit",
+          "value": 0.076,
+          "series": "DuckDB"
+        },
+        {
+          "label": "A 1 commit",
+          "value": 0.077,
+          "series": "Polars"
+        },
+        {
+          "label": "A 1 commit",
+          "value": 8.645,
+          "series": "Spark"
+        },
+        {
+          "label": "B 1k commits",
+          "value": 3.571,
+          "series": "DuckDB"
+        },
+        {
+          "label": "B 1k commits",
+          "value": 2.898,
+          "series": "Polars"
+        },
+        {
+          "label": "B 1k commits",
+          "value": 15.925,
+          "series": "Spark"
+        },
+        {
+          "label": "B checkpoint",
+          "value": 0.267,
+          "series": "DuckDB"
+        },
+        {
+          "label": "B checkpoint",
+          "value": 0.342,
+          "series": "Polars"
+        },
+        {
+          "label": "B checkpoint",
+          "value": 7.552,
+          "series": "Spark"
+        },
+        {
+          "label": "B compacted",
+          "value": 0.13,
+          "series": "DuckDB"
+        },
+        {
+          "label": "B compacted",
+          "value": 0.115,
+          "series": "Polars"
+        },
+        {
+          "label": "B compacted",
+          "value": 6.399,
+          "series": "Spark"
+        }
+      ]
+    },
+    {
+      "title": "Warm read time, sum of 3 query medians",
+      "unit": "s",
+      "bars": [
+        {
+          "label": "A 1 commit",
+          "value": 0.051,
+          "series": "DuckDB"
+        },
+        {
+          "label": "A 1 commit",
+          "value": 0.034,
+          "series": "Polars"
+        },
+        {
+          "label": "A 1 commit",
+          "value": 1.682,
+          "series": "Spark"
+        },
+        {
+          "label": "B 1k commits",
+          "value": 3.631,
+          "series": "DuckDB"
+        },
+        {
+          "label": "B 1k commits",
+          "value": 0.249,
+          "series": "Polars"
+        },
+        {
+          "label": "B 1k commits",
+          "value": 2.787,
+          "series": "Spark"
+        },
+        {
+          "label": "B checkpoint",
+          "value": 0.254,
+          "series": "DuckDB"
+        },
+        {
+          "label": "B checkpoint",
+          "value": 0.254,
+          "series": "Polars"
+        },
+        {
+          "label": "B checkpoint",
+          "value": 2.675,
+          "series": "Spark"
+        },
+        {
+          "label": "B compacted",
+          "value": 0.118,
+          "series": "DuckDB"
+        },
+        {
+          "label": "B compacted",
+          "value": 0.041,
+          "series": "Polars"
+        },
+        {
+          "label": "B compacted",
+          "value": 1.257,
+          "series": "Spark"
+        }
+      ]
+    },
+    {
+      "title": "Cold read slowdown vs the one-commit table A",
+      "unit": "x",
+      "bars": [
+        {
+          "label": "B 1k commits",
+          "value": 47.29,
+          "series": "DuckDB"
+        },
+        {
+          "label": "B 1k commits",
+          "value": 37.71,
+          "series": "Polars"
+        },
+        {
+          "label": "B 1k commits",
+          "value": 1.84,
+          "series": "Spark"
+        },
+        {
+          "label": "B checkpoint",
+          "value": 3.53,
+          "series": "DuckDB"
+        },
+        {
+          "label": "B checkpoint",
+          "value": 4.44,
+          "series": "Polars"
+        },
+        {
+          "label": "B checkpoint",
+          "value": 0.87,
+          "series": "Spark"
+        },
+        {
+          "label": "B compacted",
+          "value": 1.73,
+          "series": "DuckDB"
+        },
+        {
+          "label": "B compacted",
+          "value": 1.49,
+          "series": "Polars"
+        },
+        {
+          "label": "B compacted",
+          "value": 0.74,
+          "series": "Spark"
+        }
+      ]
+    }
+  ],
+  "table": {
+    "title": "Median read time per query (cold = fresh handle, warm = reused handle)",
+    "headers": [
+      "State",
+      "Query",
+      "DuckDB cold",
+      "DuckDB warm",
+      "Polars cold",
+      "Polars warm",
+      "Spark cold",
+      "Spark warm"
+    ],
+    "rows": [
+      [
+        "A 1 commit",
+        "count",
+        "0.010 s",
+        "0.009 s",
+        "0.011 s",
+        "0.002 s",
+        "3.991 s",
+        "0.416 s"
+      ],
+      [
+        "A 1 commit",
+        "day_sum",
+        "0.041 s",
+        "0.017 s",
+        "0.034 s",
+        "0.018 s",
+        "2.439 s",
+        "0.421 s"
+      ],
+      [
+        "A 1 commit",
+        "group_by",
+        "0.024 s",
+        "0.025 s",
+        "0.032 s",
+        "0.014 s",
+        "2.214 s",
+        "0.845 s"
+      ],
+      [
+        "B 1k commits",
+        "count",
+        "1.342 s",
+        "1.185 s",
+        "0.975 s",
+        "0.094 s",
+        "4.153 s",
+        "0.368 s"
+      ],
+      [
+        "B 1k commits",
+        "day_sum",
+        "1.048 s",
+        "1.123 s",
+        "0.949 s",
+        "0.012 s",
+        "7.869 s",
+        "0.889 s"
+      ],
+      [
+        "B 1k commits",
+        "group_by",
+        "1.181 s",
+        "1.322 s",
+        "0.974 s",
+        "0.142 s",
+        "3.903 s",
+        "1.530 s"
+      ],
+      [
+        "B checkpoint",
+        "count",
+        "0.116 s",
+        "0.105 s",
+        "0.125 s",
+        "0.112 s",
+        "2.165 s",
+        "0.318 s"
+      ],
+      [
+        "B checkpoint",
+        "day_sum",
+        "0.030 s",
+        "0.028 s",
+        "0.049 s",
+        "0.016 s",
+        "2.347 s",
+        "0.532 s"
+      ],
+      [
+        "B checkpoint",
+        "group_by",
+        "0.121 s",
+        "0.121 s",
+        "0.168 s",
+        "0.126 s",
+        "3.039 s",
+        "1.825 s"
+      ],
+      [
+        "B compacted",
+        "count",
+        "0.042 s",
+        "0.035 s",
+        "0.028 s",
+        "0.002 s",
+        "2.252 s",
+        "0.259 s"
+      ],
+      [
+        "B compacted",
+        "day_sum",
+        "0.047 s",
+        "0.041 s",
+        "0.048 s",
+        "0.020 s",
+        "2.118 s",
+        "0.406 s"
+      ],
+      [
+        "B compacted",
+        "group_by",
+        "0.041 s",
+        "0.042 s",
+        "0.039 s",
+        "0.019 s",
+        "2.029 s",
+        "0.592 s"
+      ]
+    ]
+  },
+  "environment": {
+    "cpus": 16
+  }
+}
